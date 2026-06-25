@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ZoneGamer</title>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #0f0f1a;
+      color: white;
+    }
+
+    header {
+      background: linear-gradient(90deg, #6a00ff, #00b3ff);
+      padding: 20px;
+      text-align: center;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 40px;
+    }
+
+    nav {
+      display: flex;
+      justify-content: center;
+      background: #1a1a2e;
+      padding: 10px;
+      gap: 20px;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    nav a:hover {
+      color: #00b3ff;
+    }
+
+    .container {
+      padding: 20px;
+      max-width: 1000px;
+      margin: auto;
+    }
+
+    .card {
+      background: #1a1a2e;
+      padding: 15px;
+      margin: 10px 0;
+      border-radius: 10px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 15px;
+      background: #111;
+      margin-top: 20px;
+      font-size: 14px;
+    }
+
+    .games {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 10px;
+    }
+
+    .game {
+      background: #222244;
+      padding: 15px;
+      border-radius: 10px;
+      text-align: center;
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <h1>ZoneGamer</h1>
+  <p>Le hub gaming ultime</p>
+</header>
+
+<nav>
+  <a href="#">Accueil</a>
+  <a href="#jeux">Jeux</a>
+  <a href="#actus">Actus</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<div class="container">
+
+  <section id="actus" class="card">
+    <h2>🔥 Actualités</h2>
+    <p>Bienvenue sur ZoneGamer ! Découvre les dernières infos gaming, tournois et mises à jour.</p>
+  </section>
+
+  <section id="jeux" class="card">
+    <h2>🎮 Jeux populaires</h2>
+
+    <div class="games">
+      <div class="game">Fortnite</div>
+      <div class="game">VALORANT</div>
+      <div class="game">Roblox</div>
+      <div class="game">Brawl Stars</div>
+      <div class="game">Minecraft</div>
+    </div>
+  </section>
+
+  <section class="card" id="contact">
+    <h2>📩 Contact</h2>
+    <p>Email : contact@zonegamer.com</p>
+  </section>
+
+</div>
+
+<footer>
+  © 2026 ZoneGamer - Tous droits réservés
+</footer>
+
+</body>
+</html>
